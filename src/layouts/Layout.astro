@@ -1,22 +1,43 @@
 ---
 import "../styles/global.css";
+import Font from "astro/components/Font.astro";
+
+
+interface Props {
+	title: string;
+	description: string;
+}
+
+const { title, description } = Astro.props;
+
+//nos brinda el origen del sitio web, es decir nos brinda la url o link del sitio y la coloca en la etiqueta meta
+const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : Astro.url.href;
+
 ---
+
+
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
+		<link rel="icon" type="image/svg+xml" href="https://res.cloudinary.com/reservassistemspacloudinaryname/image/upload/v1796010237/INGE_ANTONY_uqbxbd.png" />
+		<link rel="icon" href="https://res.cloudinary.com/reservassistemspacloudinaryname/image/upload/v1796010237/INGE_ANTONY_uqbxbd.png" />
 		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content="Ingeniero Antony Gabriel Vasquez Guerrero profesional con un larga trayectoria en el sector empresarial, generando crecimiento a empresa medianas y grandes, optimizando procesos y generando utilidades exponenciales a beneficio corporativo.">
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
 			rel="stylesheet"
 		/>
-		<title>Astro Basics</title>
+		<title>Ingeniero Antony Gabriel Guerrero Vazquez</title>
+		<!-- Open Graph -->
+		<meta property="og:title" content={title} /> <!-- Garantiza que cuando se comprate el enlace, la url tenga un titulo de la pagina -->
+		<meta property="og:description" content={description} /> <!-- Ofrece contexto rápido al usuario en redes o aplicaciones de mensajería antes de que decida abrir el enlace. evitando el enlace aburrido sin ninguna descripcion -->
+		<meta property="og:url" content={canonicalURL} /> <!-- Evita que Google te penalice por contenido duplicado si existen URLs con parámetros o barras finales diferentes.-->
+		<meta property="og:type" content="website" /> <!-- Evita que las redes sociales traten URLs con parámetros o referencias como páginas separadas en sus vistas previas y métricas. -->
 	</head>
 	<body>
 		<slot />
