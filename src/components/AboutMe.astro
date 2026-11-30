@@ -1,0 +1,59 @@
+
+
+
+---
+const highlights = [
+  { label: "Sector Empresarial", value: "SAC y SAA" },
+  { label: "Enfoque", value: "Crecimiento y optimizacion" },
+  { label: "Utilidades generadas", value: "+ 300%" },
+];
+---
+
+<section id="acerca-de-mi" class="border-t border-white/10 px-6 py-24 sm:px-12 lg:px-16">
+  <div class="mx-auto max-w-6xl">
+    <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
+      <!-- Columna izquierda -->
+      <div class="animar animationLeftRigth lg:col-span-5">
+        <span
+          class="inline-block rounded-full px-4 py-1 text-xs font-bold tracking-[0.14em] text-zinc-900 uppercase"
+        >
+          Acerca de mi
+        </span>
+        <h2 class="font-display mt-5 text-3xl font-extrabold tracking-tight sm:text-4xl">
+          Contruyendo valor para tu marca / empresa con soluciones reales y escalables.
+        </h2>
+      </div>
+
+      <!-- Columna derecha -->
+      <div class="animar animationrigthLeft space-y-6 text-base leading-relaxed sm:text-lg lg:col-span-7">
+        <p>
+          Soy experto en Gestion Comercial, con experiencia en el área comercial, logística y producción. 
+          He liderado emprendimientos como la marca @OhMangoPerú, @Differ, entre otros. 
+          Durante los utimos años he generado valor a muchas empresas del Perú, optimizando procesos logisticos,
+          financieros y de gestion, permitiendo a las empresas tener un aceleracion exponencial de crecimiento; Durante nuestro
+          trabajo hemos logrado hacer crecer PYMES que ahora facturan 300% más de lo que lo hacian 5 años antes.
+        </p>
+        
+
+        <!-- Tarjetas resumen -->
+        <div class="grid grid-cols-1 gap-4 pt-4 sm:grid-cols-3">
+          {
+            highlights.map((item, highlightIndex) => (
+              <div
+                class="animar animationFade rounded-2xl border border-white/10 bg-white/[0.03] p-5"
+                style={`--animation-delay: ${highlightIndex * 80}ms`}
+              >
+                <p class="text-xs font-medium tracking-wider text-zinc-400 uppercase">
+                  {item.label}
+                </p>
+                <p class="font-display mt-1.5 text-lg font-bold text-[#bf7b8e]">
+                  {item.value}
+                </p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

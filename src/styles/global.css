@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anton", Impact, sans-serif;
+  --font-serif-editorial: "Instrument Serif", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --color-paper: #e6e5e0;
+  --color-paper-dark: #dad8d1;
+  --color-ink: #171717;
+  --color-muted: #5c5b57;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--color-ink);
+    color: var(--color-paper);
+  }
+}
+
+
+
+
+
+@keyframes arribaAbajo {
+  0% {
+    opacity: 0;
+    transform: translateY(-100px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0px);
+
+  }
+}
+
+
+.animationArribaAbajo {
+  animation: arribaAbajo 1.2s ease-out forwards;
+  animation-play-state: paused;
+}
+
+.animationArribaAbajo.active {
+  animation: arribaAbajo 1.2s ease-out forwards;
+  animation-play-state: running;
+}
+
+@keyframes abajoArriba {
+  0% {
+    opacity: 0;
+    transform: translateY(100px);
+
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+
+.animationAbajoArriba {
+  animation: abajoArriba 1.2s ease-out forwards;
+  animation-play-state: paused;
+}
+
+.animationAbajoArriba.active {
+  animation: abajoArriba 1.2s ease-out forwards;
+  animation-play-state: running;
+}
+
+
+
+
+@keyframes scaleAnimation {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+.animationScale {
+  animation: scaleAnimation 1.2s ease-out forwards;
+  animation-play-state: paused;
+}
+
+.animationScale.active {
+  animation: scaleAnimation 1.2s ease-out forwards;
+  animation-play-state: running;
+}
+
+
+@keyframes derechaIzquierda {
+  0%{
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0%);
+  }
+}
+
+.animationrigthLeft {
+  animation: derechaIzquierda 1.2s ease-out forwards;
+  animation-play-state: paused;
+}
+.animationrigthLeft.active {
+  animation: derechaIzquierda 1.2s ease-out forwards;
+  animation-play-state: running;
+}
+
+
+
+
+
+
+@keyframes izquierdaDerecha {
+  0%{
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0%);
+  }
+}
+
+
+.animationLeftRigth {
+  animation: izquierdaDerecha 1.2s ease-out forwards;
+  animation-play-state: paused;
+}
+.animationLeftRigth.active {
+  animation: izquierdaDerecha 1.2s ease-out forwards;
+  animation-play-state: running;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.animationFade {
+  animation: fadeIn 0.8s ease-out forwards;
+  animation-play-state: paused;
+}
+
+.animationFade.active {
+  animation: fadeIn 0.8s ease-out forwards;
+  animation-play-state: running;
+}
+
+.animar[class*="animation"] {
+  animation-delay: var(--animation-delay, 0ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animationArribaAbajo,
+  .animationAbajoArriba,
+  .animationScale,
+  .animationrigthLeft,
+  .animationLeftRigth,
+  .animationFade {
+    animation: none !important;
+  }
+}
+
+
+

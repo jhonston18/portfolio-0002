@@ -1,0 +1,236 @@
+---
+// Fotografía de retrato en estudio con tonos neutros que armonizan con #e6e5e0
+const portraitImg =
+  "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85";
+
+const stats = [
+  { value: "4+", label: "Años construyendo y liderando" },
+  { value: "35+", label: "Negocios acelerados" },
+  { value: "*99%", label: "Optimizacion y calidad" },
+  { value: "20+", label: "Clientes y PYMES" },
+];
+
+const pillars = [
+  {
+    title: "ACELERADOR DE PYMES",
+    desc: "Acelerando PYMES en el sector logistico y financiero optimizando procesos",
+  },
+  {
+    title: "GROW PARNER",
+    desc: "Tranformacion de pequeños emprendimientos en marcas exitosas que obtienen resultados exponenciales a largo y corto plazo.",
+  },
+  {
+    title: "ACESOR LOGISTICO",
+    desc: "Optimizacion de procesos logisticos para empresas SAC y SAA.",
+  },
+  {
+    title: "CATEDRATICO UNIVERSITARIO",
+    desc: "Brindando valioso conocimiento a futuros profesionales en las distintas Universidades de prestigio en el pais.",
+  },
+];
+---
+
+<header id="inicio" class="relative mx-auto max-w-[1380px] px-6 pt-7 pb-14 sm:px-12 lg:px-16">
+  <!-- Navbar superior -->
+  <nav class="relative z-20 flex items-center justify-between">
+    <a href="#inicio" class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase">
+      <span class="h-2 w-2 rounded-full bg-[#171717]"></span>
+      <span>Antony Vazquez</span>
+    </a>
+
+    <!-- Botón MENU tipo píldora -->
+    <div class="relative">
+      <button
+        id="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        class="inline-flex items-center gap-3 rounded-full bg-[#171717] px-4 py-2 text-[11px] font-bold tracking-[0.14em] text-[#e6e5e0] uppercase transition-transform hover:scale-105 cursor-pointer"
+      >
+        <span>Menu</span>
+        <span class="flex flex-col gap-1">
+          <span class="block h-[1.5px] w-3.5 bg-[#e6e5e0]"></span>
+          <span class="block h-[1.5px] w-3.5 bg-[#e6e5e0]"></span>
+        </span>
+      </button>
+
+      <!-- Menú desplegable -->
+      <div
+        id="menu-dropdown"
+        class="hidden absolute right-0 mt-3 w-48 rounded-2xl border border-black/10 bg-[#171717] p-3 text-xs font-semibold tracking-wider text-[#e6e5e0] uppercase shadow-xl"
+      >
+        <a href="#inicio" target="_blank" class="block rounded-xl px-3 py-2.5 hover:bg-white/10">Inicio</a>
+        <a href="#acerca-de-mi" target="_blank" class="block rounded-xl px-3 py-2.5 hover:bg-white/10">Acerca de mi</a>
+        <a href="#experiencia" target="_blank" class="block rounded-xl px-3 py-2.5 hover:bg-white/10">Experiencia</a>
+        <a href="https://www.instagram.com/ingetonyv/" target="_blank" class="block rounded-xl px-3 py-2.5 hover:bg-white/10">Contactame</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Retrato central en arco invertido (en desktop nace desde el borde superior como en la imagen) -->
+  <div
+    class="mx-auto mt-8 w-[270px] sm:w-[340px] lg:pointer-events-none lg:absolute lg:top-0 lg:left-1/2 lg:mt-0 lg:w-[390px] lg:-translate-x-1/2 xl:w-[430px]"
+  >
+    <div class="animar animationScale aspect-[3/4.1] w-full overflow-hidden rounded-b-full bg-[#c9c7bf] shadow-sm">
+      <img
+        src="https://res.cloudinary.com/reservassistemspacloudinaryname/image/upload/v1795985383/image.png_4a7aa347_2K_lfto4m.jpg"
+        alt="Retrato del ingeniero de software"
+        class="h-full w-full object-cover object-top grayscale-[15%] contrast-[1.03]"
+      />
+    </div>
+  </div>
+
+  <!-- Grid principal del Hero: Izquierda (Titular) + Derecha (Métricas) -->
+  <div class="relative z-10 mt-10 grid grid-cols-1 items-center gap-12 lg:mt-16 lg:grid-cols-12">
+    <!-- Bloque izquierdo -->
+    <div class="lg:col-span-5">
+      <p class="animar animationArribaAbajo font-serif-editorial text-2xl text-[#171717]/90 sm:text-3xl">
+        Hey, Soy Antony,
+      </p>
+
+      <h1 class="animar animationAbajoArriba font-display mt-2 text-[3.5rem] leading-[0.94] tracking-tight text-[#171717] uppercase sm:text-[4.5rem] xl:text-[5.25rem]">
+        Ingeniero 
+        <span class="block">
+          
+          industrial
+        </span>
+        
+      </h1>
+
+      <p class="animar animationAbajoArriba mt-5 max-w-xs text-xs leading-relaxed text-[#5c5b57] sm:text-sm" style="--animation-delay: 100ms">
+        Transformando y acelerando pequeños y medianos emprendimientos en marcas escalables que generan resultados reales y valor para sus clientes.
+      </p>
+
+      <a
+        href="https://www.instagram.com/ingetonyv/"
+        target="_blank"
+        class="animar animationAbajoArriba mt-7 inline-flex items-center gap-3 rounded-full bg-[#171717] py-1.5 pr-1.5 pl-5 text-[11px] font-bold tracking-[0.14em] text-[#e6e5e0] uppercase transition-transform hover:scale-[1.03]"
+        style="--animation-delay: 200ms"
+      >
+        <span>Contactame</span>
+        <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[#e6e5e0] text-[#171717]">
+          &rarr;
+        </span>
+      </a>
+    </div>
+
+    <!-- Espaciador central para el arco en pantallas grandes -->
+    <div class="hidden lg:col-span-4 lg:block"></div>
+
+    <!-- Métricas a la derecha -->
+    <div class="grid grid-cols-2 gap-6 sm:grid-cols-4 lg:col-span-3 lg:grid-cols-1 lg:gap-7 lg:text-right">
+      {
+        stats.map((stat, statIndex) => (
+          <div class="animar animationFade" style={`--animation-delay: ${statIndex * 80}ms`}>
+            <p class="font-display text-3xl tracking-tight text-[#171717] sm:text-3xl">
+              {stat.value}
+            </p>
+            <p class="mt-0.5 text-[12px] font-medium text-[#5c5b57]">
+              {stat.label}
+            </p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+
+  <!-- Fila de 4 pilares inferiores -->
+  <div class="mt-16 grid grid-cols-1 gap-8 border-t border-black/10 pt-8 sm:grid-cols-2 lg:mt-24 lg:grid-cols-4">
+    {
+      pillars.map((item, pillarIndex) => (
+      <div class="animar animationFade" style={`--animation-delay: ${pillarIndex * 80}ms`}>
+          <h2 class="font-display text-sm tracking-wide text-[#171717] uppercase">
+            {item.title}
+          </h2>
+          <p class="mt-2 text-xs leading-relaxed text-[#5c5b57]">
+            {item.desc}
+          </p>
+        </div>
+      ))
+    }
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById("menu-toggle");
+  const dropdown = document.getElementById("menu-dropdown");
+
+  btn?.addEventListener("click", () => {
+    const isHidden = dropdown?.classList.contains("hidden");
+    dropdown?.classList.toggle("hidden");
+    btn.setAttribute("aria-expanded", String(isHidden));
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!btn?.contains(e.target as Node) && !dropdown?.contains(e.target as Node)) {
+      dropdown?.classList.add("hidden");
+      btn?.setAttribute("aria-expanded", "false");
+    }
+  });
+
+
+  
+  const initializeScrollAnimations = () => {
+    const animatedElements = document.querySelectorAll(
+      ".animar, .animationArribaAbajo, .animationAbajoArriba, .animationScale",
+    );
+    const isAtPageBottom = () =>
+      window.scrollY + window.innerHeight >=
+      document.documentElement.scrollHeight - 1;
+    let reachedPageBottom = isAtPageBottom();
+
+    if (!reachedPageBottom) {
+      document
+        .querySelector(".animar.animationArribaAbajo")
+        ?.classList.add("active");
+    }
+
+    if (!("IntersectionObserver" in window)) {
+      if (!reachedPageBottom) {
+        animatedElements.forEach((element) => element.classList.add("active"));
+      }
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (reachedPageBottom || isAtPageBottom()) {
+          reachedPageBottom = true;
+          observer.disconnect();
+          return;
+        }
+
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 },
+    );
+
+    const stopObservingAtPageBottom = () => {
+      if (isAtPageBottom()) {
+        reachedPageBottom = true;
+        observer.disconnect();
+        window.removeEventListener("scroll", stopObservingAtPageBottom);
+      }
+    };
+
+    window.addEventListener("scroll", stopObservingAtPageBottom, {
+      passive: true,
+    });
+
+    if (!reachedPageBottom) {
+      animatedElements.forEach((element) => observer.observe(element));
+    }
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeScrollAnimations, {
+      once: true,
+    });
+  } else {
+    initializeScrollAnimations();
+  }
+</script>
