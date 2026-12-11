@@ -32,21 +32,21 @@ const projects = [
 
 <section id="proyectos" class="px-6 sm:px-12 lg:px-20 py-24 border-t border-[#231F1E]/15">
   <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-16 gap-4">
-    <div>
+    <div class="animar animationAbajoArriba">
       <span class="text-xs font-bold uppercase tracking-widest text-[#5C4338]">02 / Selected Work</span>
       <h2 class="mt-3 text-4xl sm:text-6xl font-extrabold uppercase tracking-[-0.03em] leading-none">
         PROYECTOS
       </h2>
     </div>
-    <p class="text-sm text-[#231F1E]/65 max-w-xs">
+    <p class="animar animationrigthLeft text-sm text-[#231F1E]/65 max-w-xs" style="--animation-delay: 120ms">
       Selección de aplicaciones desarrolladas desde la arquitectura hasta el despliegue en tiendas.
     </p>
   </div>
 
   <div class="divide-y divide-[#231F1E]/15 border-y border-[#231F1E]/15">
     {
-      projects.map((project) => (
-        <article class="group py-10 sm:py-12 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center transition-colors hover:bg-[#EAEAE6] px-4 -mx-4">
+      projects.map((project, index) => (
+        <article class="animar animationAbajoArriba group py-10 sm:py-12 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center transition-colors hover:bg-[#EAEAE6] px-4 -mx-4" style={`--animation-delay: ${index * 120}ms`}>
           <div class="lg:col-span-1 text-sm font-bold text-[#5C4338]">
             {project.number}
           </div>

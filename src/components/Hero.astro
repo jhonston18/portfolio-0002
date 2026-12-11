@@ -4,26 +4,26 @@ const heroImageUrl =
 ---
 
 <header class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between px-6 sm:px-12 lg:px-20 py-8 sm:py-12 bg-[#0F0E0E] text-[#F4F4F2]">
-  <!-- Imagen de fondo completa -->
+  
   <img
     src={heroImageUrl}
     alt="Eduardo Vilchez - App Developer"
     class="absolute inset-0 h-full w-full object-cover object-[75%_center] sm:object-right z-0"
   />
 
-  <!-- Sombra/Gradiente oscuro que afecta la parte izquierda de la imagen -->
+ <!-- Sombra oscura inferior en desktop -->
   <div
     class="absolute inset-0 z-10 pointer-events-none"
     style="background: linear-gradient(90deg, rgba(15, 14, 14, 0.96) 0%, rgba(15, 14, 14, 0.85) 40%, rgba(15, 14, 14, 0.35) 72%, rgba(15, 14, 14, 0.08) 100%);"
   ></div>
 
-  <!-- Sombra oscura inferior en móviles para garantizar lectura -->
+  <!-- Sombra oscura inferior en moviles -->
   <div
     class="absolute inset-0 z-10 sm:hidden pointer-events-none bg-gradient-to-t from-[#0F0E0E]/95 via-[#0F0E0E]/40 to-[#0F0E0E]/70"
   ></div>
 
   <!-- Barra superior minimalista -->
-  <nav class="relative z-20 flex items-center justify-between text-xs sm:text-sm font-medium tracking-tight text-[#F4F4F2]/80">
+  <nav class="animar animationFade relative z-20 flex items-center justify-between text-xs sm:text-sm font-medium tracking-tight text-[#F4F4F2]/80">
     <span>Eduardo Vilchez</span>
     <div class="hidden md:flex items-center gap-8">
       <a href="#proyectos" class="hover:text-[#D6B8A8] transition-colors">Proyectos</a>
@@ -35,7 +35,7 @@ const heroImageUrl =
   </nav>
 
   <!-- Titular Principal superpuesto sobre la sombra negra izquierda -->
-  <div class="relative z-20 my-auto pt-12 pb-8 max-w-4xl">
+  <div class="animar animationAbajoArriba relative z-20 my-auto pt-12 pb-8 max-w-4xl">
     <h1 class="text-[3.5rem] sm:text-[5.5rem] lg:text-[7.5rem] font-extrabold uppercase leading-[0.92] tracking-[-0.04em] text-[#F4F4F2] drop-shadow-[0_6px_28px_rgba(0,0,0,0.85)]">
       APP
       <br />
@@ -44,7 +44,7 @@ const heroImageUrl =
   </div>
 
   <!-- Firma inferior izquierda -->
-  <div class="relative z-20 flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+  <div class="animar animationAbajoArriba relative z-20 flex flex-col sm:flex-row sm:items-end justify-between gap-6" style="--animation-delay: 150ms">
     <div>
       <p class="text-xs sm:text-sm font-medium text-[#F4F4F2]/75 mb-1">
         Presentation by
@@ -56,7 +56,8 @@ const heroImageUrl =
 
     <a
       href="#proyectos"
-      class="inline-flex items-center gap-3 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#F4F4F2] border-b-2 border-[#F4F4F2] pb-1 hover:text-[#D6B8A8] hover:border-[#D6B8A8] transition-colors w-fit"
+      class="animar animationrigthLeft inline-flex items-center gap-3 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#F4F4F2] border-b-2 border-[#F4F4F2] pb-1 hover:text-[#D6B8A8] hover:border-[#D6B8A8] transition-colors w-fit"
+      style="--animation-delay: 250ms"
     >
       Explorar portafolio
       <span aria-hidden="true">↓</span>
