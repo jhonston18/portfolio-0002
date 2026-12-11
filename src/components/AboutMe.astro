@@ -1,57 +1,34 @@
+<section id="sobre-mi" class="px-6 sm:px-12 lg:px-20 py-24 border-t border-[#231F1E]/15">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+    <div class="lg:col-span-4">
+      <span class="text-xs font-bold uppercase tracking-widest text-[#5C4338]">01 / Perfil</span>
+      <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold uppercase tracking-tight leading-none">
+        Código limpio.
+        <br />
+        Diseño funcional.
+      </h2>
+    </div>
 
+    <div class="lg:col-span-8 space-y-6">
+      <p class="text-xl sm:text-2xl font-medium leading-relaxed text-[#231F1E]/90">
+        Soy Eduardo Vilchez, desarrollador de aplicaciones enfocado en crear productos digitales rápidos, escalables y con interfaces intuitivas tanto para entornos móviles como web.
+      </p>
+      <p class="text-base text-[#231F1E]/70 leading-relaxed max-w-2xl">
+        Combino arquitectura moderna de software con sensibilidad visual editorial para transformar ideas complejas en experiencias fluidas que los usuarios disfrutan utilizar cada día.
+      </p>
 
-
----
-const highlights = [
-  { label: "Sector Empresarial", value: "SAC y SAA" },
-  { label: "Enfoque", value: "Crecimiento y optimizacion" },
-  { label: "Utilidades generadas", value: "+ 300%" },
-];
----
-
-<section id="acerca-de-mi" class="border-t border-white/10 px-6 py-24 sm:px-12 lg:px-16">
-  <div class="mx-auto max-w-6xl">
-    <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
-      <!-- Columna izquierda -->
-      <div class="animar animationLeftRigth lg:col-span-5">
-        <span
-          class="inline-block rounded-full px-4 py-1 text-xs font-bold tracking-[0.14em] text-zinc-900 uppercase"
-        >
-          Acerca de mi
-        </span>
-        <h2 class="font-display mt-5 text-3xl font-extrabold tracking-tight sm:text-4xl">
-          Contruyendo valor para tu marca / empresa con soluciones reales y escalables.
-        </h2>
-      </div>
-
-      <!-- Columna derecha -->
-      <div class="animar animationrigthLeft space-y-6 text-base leading-relaxed sm:text-lg lg:col-span-7">
-        <p>
-          Soy experto en Gestion Comercial, con experiencia en el área comercial, logística y producción. 
-          He liderado emprendimientos como la marca @OhMangoPerú, @Differ, entre otros. 
-          Durante los utimos años he generado valor a muchas empresas del Perú, optimizando procesos logisticos,
-          financieros y de gestion, permitiendo a las empresas tener un aceleracion exponencial de crecimiento; Durante nuestro
-          trabajo hemos logrado hacer crecer PYMES que ahora facturan 300% más de lo que lo hacian 5 años antes.
-        </p>
-        
-
-        <!-- Tarjetas resumen -->
-        <div class="grid grid-cols-1 gap-4 pt-4 sm:grid-cols-3">
-          {
-            highlights.map((item, highlightIndex) => (
-              <div
-                class="animar animationFade rounded-2xl border border-white/10 bg-white/[0.03] p-5"
-                style={`--animation-delay: ${highlightIndex * 80}ms`}
-              >
-                <p class="text-xs font-medium tracking-wider text-zinc-400 uppercase">
-                  {item.label}
-                </p>
-                <p class="font-display mt-1.5 text-lg font-bold text-[#bf7b8e]">
-                  {item.value}
-                </p>
-              </div>
-            ))
-          }
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-8 pt-8 border-t border-[#231F1E]/10">
+        <div>
+          <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#231F1E]">+15</p>
+          <p class="text-xs uppercase tracking-wider text-[#231F1E]/60 mt-1">Apps desplegadas</p>
+        </div>
+        <div>
+          <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#231F1E]">iOS / Android</p>
+          <p class="text-xs uppercase tracking-wider text-[#231F1E]/60 mt-1">Desarrollo Multiplataforma</p>
+        </div>
+        <div>
+          <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#231F1E]">100%</p>
+          <p class="text-xs uppercase tracking-wider text-[#231F1E]/60 mt-1">Enfoque en rendimiento</p>
         </div>
       </div>
     </div>

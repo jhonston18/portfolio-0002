@@ -1,0 +1,45 @@
+---
+const capabilities = [
+  {
+    title: "Desarrollo Mobile",
+    items: ["React Native / Expo", "Flutter", "SwiftUI (iOS)", "Publicación en App Store & Google Play"],
+  },
+  {
+    title: "Frontend & Web Apps",
+    items: ["Astro & Next.js", "TypeScript", "Tailwind CSS", "Animaciones e Interacción UI"],
+  },
+  {
+    title: "Backend & Cloud",
+    items: ["Node.js & APIs REST/GraphQL", "Supabase & PostgreSQL", "Autenticación y Seguridad", "Notificaciones Push & Realtime"],
+  },
+];
+---
+
+<section id="servicios" class="px-6 sm:px-12 lg:px-20 py-24 bg-[#231F1E] text-[#F4F4F2]">
+  <div class="mb-16">
+    <span class="text-xs font-bold uppercase tracking-widest text-[#C4A89B]">03 / Capabilities</span>
+    <h2 class="mt-3 text-4xl sm:text-6xl font-extrabold uppercase tracking-[-0.03em] leading-none">
+      STACK & SERVICIOS
+    </h2>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-10 border-t border-[#F4F4F2]/15 pt-12">
+    {
+      capabilities.map((cap) => (
+        <div class="space-y-6">
+          <h3 class="text-xl font-extrabold uppercase tracking-tight text-[#F4F4F2]">
+            {cap.title}
+          </h3>
+          <ul class="space-y-3 text-sm sm:text-base text-[#F4F4F2]/75">
+            {cap.items.map((item) => (
+              <li class="flex items-center gap-3">
+                <span class="h-1.5 w-1.5 bg-[#5C4338] inline-block" />
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+</section>
